@@ -1,0 +1,322 @@
+[
+  {
+    "id": 2,
+    "name": "Mateo Rossi",
+    "username": "Teo_Arg",
+    "email": "mrossi@buenosaires.ar",
+    "address": {
+      "street": "Av. Corrientes 1234",
+      "suite": "Piso 4B",
+      "city": "Buenos Aires",
+      "zipcode": "C1043",
+      "geo": {
+        "lat": "-34.6037",
+        "lng": "-58.3816"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "name": "Valentina Silva",
+    "username": "Vale_Rio",
+    "email": "vsilva@copacabana.br",
+    "address": {
+      "street": "Rua Barata Ribeiro",
+      "suite": "Apto 201",
+      "city": "Rio de Janeiro",
+      "zipcode": "22040-002",
+      "geo": {
+        "lat": "-22.9068",
+        "lng": "-43.1729"
+      }
+    }
+  },
+  {
+    "id": 4,
+    "name": "Ximena Ortiz",
+    "username": "Xime_CDMX",
+    "email": "xortiz@reforma.mx",
+    "address": {
+      "street": "Paseo de la Reforma",
+      "suite": "Torre A",
+      "city": "Ciudad de México",
+      "zipcode": "06000",
+      "geo": {
+        "lat": "19.4326",
+        "lng": "-99.1332"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "Santiago Peña",
+    "username": "Santi_Bog",
+    "email": "spena@andino.co",
+    "address": {
+      "street": "Carrera 7 #71-21",
+      "suite": "Oficina 502",
+      "city": "Bogotá",
+      "zipcode": "110221",
+      "geo": {
+        "lat": "4.7110",
+        "lng": "-74.0721"
+      }
+    }
+  },
+  {
+    "id": 6,
+    "name": "Isabella Flores",
+    "username": "Isa_Lima",
+    "email": "iflores@miraflores.pe",
+    "address": {
+      "street": "Av. Larco 456",
+      "suite": "Dep. 302",
+      "city": "Lima",
+      "zipcode": "15074",
+      "geo": {
+        "lat": "-12.0464",
+        "lng": "-77.0428"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "name": "Joaquín Castro",
+    "username": "Joaco_STGO",
+    "email": "jcastro@providencia.cl",
+    "address": {
+      "street": "Av. Providencia 2200",
+      "suite": "Local 15",
+      "city": "Santiago",
+      "zipcode": "7500000",
+      "geo": {
+        "lat": "-33.4489",
+        "lng": "-70.6693"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "name": "Lucía Méndez",
+    "username": "Lu_Mty",
+    "email": "lmendez@spgg.mx",
+    "address": {
+      "street": "Calzada del Valle",
+      "suite": "Suite 10",
+      "city": "Monterrey",
+      "zipcode": "64000",
+      "geo": {
+        "lat": "25.6866",
+        "lng": "-100.3161"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "name": "Felipe Santos",
+    "username": "Lipe_SP",
+    "email": "fsantos@paulista.br",
+    "address": {
+      "street": "Avenida Paulista 900",
+      "suite": "Andar 12",
+      "city": "São Paulo",
+      "zipcode": "01310-100",
+      "geo": {
+        "lat": "-23.5505",
+        "lng": "-46.6333"
+      }
+    }
+  },
+  {
+    "id": 10,
+    "name": "Gabriela Vera",
+    "username": "Gaby_Quito",
+    "email": "gvera@uio.ec",
+    "address": {
+      "street": "Av. Amazonas N32",
+      "suite": "Edf. Shyris",
+      "city": "Quito",
+      "zipcode": "170150",
+      "geo": {
+        "lat": "-0.1807",
+        "lng": "-78.4678"
+      }
+    }
+  },
+  {
+    "id": 11,
+    "name": "Andrés Duarte",
+    "username": "Andy_Asu",
+    "email": "aduarte@mcal.py",
+    "address": {
+      "street": "Mariscal López",
+      "suite": "Bloque C",
+      "city": "Asunción",
+      "zipcode": "1209",
+      "geo": {
+        "lat": "-25.2637",
+        "lng": "-57.5759"
+      }
+    }
+  },
+  {
+    "id": 12,
+    "name": "Mariana Paz",
+    "username": "Mari_MVD",
+    "email": "mpaz@rambla.uy",
+    "address": {
+      "street": "Bulevar Artigas",
+      "suite": "Apt. 901",
+      "city": "Montevideo",
+      "zipcode": "11000",
+      "geo": {
+        "lat": "-34.9011",
+        "lng": "-56.1645"
+      }
+    }
+  },
+  {
+    "id": 13,
+    "name": "Ricardo Gomes",
+    "username": "Rico_PTY",
+    "email": "rgomes@costadeleste.pa",
+    "address": {
+      "street": "Av. Balboa",
+      "suite": "Piso 22",
+      "city": "Panamá",
+      "zipcode": "0801",
+      "geo": {
+        "lat": "8.9824",
+        "lng": "-79.5199"
+      }
+    }
+  },
+  {
+    "id": 14,
+    "name": "Sofía Reyes",
+    "username": "Sofi_Guate",
+    "email": "sreyes@zona10.gt",
+    "address": {
+      "street": "Avenida La Reforma",
+      "suite": "Of. 404",
+      "city": "Ciudad de Guatemala",
+      "zipcode": "01010",
+      "geo": {
+        "lat": "14.6349",
+        "lng": "-90.5069"
+      }
+    }
+  },
+  {
+    "id": 15,
+    "name": "Diego Morales",
+    "username": "Diego_SJO",
+    "email": "dmorales@escazu.cr",
+    "address": {
+      "street": "Calle 32",
+      "suite": "Casa 15",
+      "city": "San José",
+      "zipcode": "10101",
+      "geo": {
+        "lat": "9.9281",
+        "lng": "-84.0907"
+      }
+    }
+  },
+  {
+    "id": 16,
+    "name": "Camila Rojas",
+    "username": "Cami_LPB",
+    "email": "crojas@sopocachi.bo",
+    "address": {
+      "street": "Av. 6 de Agosto",
+      "suite": "Torre G",
+      "city": "La Paz",
+      "zipcode": "0000",
+      "geo": {
+        "lat": "-16.4897",
+        "lng": "-68.1193"
+      }
+    }
+  },
+  {
+    "id": 17,
+    "name": "Luis Vargas",
+    "username": "Luis_CCS",
+    "email": "lvargas@chacao.ve",
+    "address": {
+      "street": "Av. Francisco de Miranda",
+      "suite": "Piso 2",
+      "city": "Caracas",
+      "zipcode": "1060",
+      "geo": {
+        "lat": "10.4806",
+        "lng": "-66.9036"
+      }
+    }
+  },
+  {
+    "id": 18,
+    "name": "Elena Torres",
+    "username": "Ele_SDQ",
+    "email": "etorres@piantini.do",
+    "address": {
+      "street": "Av. Abraham Lincoln",
+      "suite": "Apt 5",
+      "city": "Santo Domingo",
+      "zipcode": "10101",
+      "geo": {
+        "lat": "18.4861",
+        "lng": "-69.9312"
+      }
+    }
+  },
+  {
+    "id": 19,
+    "name": "Fernando Ríos",
+    "username": "Fer_Gye",
+    "email": "frios@samborondon.ec",
+    "address": {
+      "street": "Malecón 2000",
+      "suite": "Of. 12",
+      "city": "Guayaquil",
+      "zipcode": "090150",
+      "geo": {
+        "lat": "-2.1894",
+        "lng": "-79.8891"
+      }
+    }
+  },
+  {
+    "id": 20,
+    "name": "Paula Benítez",
+    "username": "Pau_Med",
+    "email": "pbenitez@poblado.co",
+    "address": {
+      "street": "Calle 10",
+      "suite": "Interior 401",
+      "city": "Medellín",
+      "zipcode": "050021",
+      "geo": {
+        "lat": "6.2442",
+        "lng": "-75.5812"
+      }
+    }
+  },
+  {
+    "id": 21,
+    "name": "Bruno Lima",
+    "username": "Bruno_SSA",
+    "email": "blima@pelourinho.br",
+    "address": {
+      "street": "Largo do Pelourinho",
+      "suite": "Casa Azul",
+      "city": "Salvador",
+      "zipcode": "40026-280",
+      "geo": {
+        "lat": "-12.9714",
+        "lng": "-38.5014"
+      }
+    }
+  }
+]
